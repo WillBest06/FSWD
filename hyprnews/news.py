@@ -2,6 +2,10 @@
 from flask import Blueprint, flash, g, redirect, render_template, request, url_for
 from werkzeug.exceptions import abort
 from urllib.parse import urlparse
+from flask_wtf import FlaskForm, CSRFProtect
+from wtforms import StringField, SubmitField
+from wtforms.validators import DataRequired
+# https://www.geeksforgeeks.org/python/csrf-protection-in-flask/
 
 #from hyprnews.auth import login_required
 from hyprnews.db import get_db
